@@ -7,7 +7,7 @@ name = "statreport"
 version = "0.1.0"
 description = "Statistical report (descriptives, correlations, ANOVA, OLS regression) from a CSV file - standard library only"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [{name = "muratagenc"}]
 keywords = ["statistics", "regression", "csv", "report", "data-analysis"]
